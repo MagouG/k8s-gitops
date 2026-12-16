@@ -9,7 +9,7 @@ spec:
   project: default
 
   source:
-    repoURL: https://github.com/MagouG/k8s-gitops.git
+    repoURL: https://github.com/<MagouG>/k8s-gitops.git
     targetRevision: main
     path: charts/monapp
     helm:
